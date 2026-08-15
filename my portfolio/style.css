@@ -1,0 +1,72 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #101827;
+    color: white;
+    text-align: center;
+}
+
+nav {
+    padding: 15px;
+    background: #17233a;
+    position: sticky;
+    top: 0;
+}
+
+nav h2 {
+    display: inline;
+    margin-right: 30px;
+    color: #00d9ff;
+}
+
+name a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+name a:hover {
+    color: #00d9ff;
+}
+
+section {
+    padding: 70px 20px;
+    min-height: 250px;
+}
+
+h1 {
+    font-size: 45px;
+    color: #00d9ff;
+}
+
+button {
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 20px;
+    background: #00d9ff;
+    cursor: pointer;
+}
+
+.card {
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    padding: 20px;
+    background: #17233a;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+footer {
+    padding: 20px;
+    background: #080d16;
+}
